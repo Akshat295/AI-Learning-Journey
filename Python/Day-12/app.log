@@ -1,0 +1,26 @@
+2027-01-02 02:12:55,858 - DEBUG - Debugging information
+2027-01-02 02:12:55,858 - INFO - Application started successfully
+2027-01-02 02:12:55,858 - WARNING - API response is slower than expected
+2027-01-02 02:12:55,858 - ERROR - Division operation failed
+Traceback (most recent call last):
+  File "C:\Users\AKSHAT JOHRI\OneDrive\Desktop\AI-Learning-Journey\Python\Day-12\practice.py", line 224, in logging_demo
+    result = 10 / 0
+             ~~~^~~
+ZeroDivisionError: division by zero
+2027-01-02 02:12:55,880 - INFO - Logging demonstration completed
+2027-01-02 02:12:55,880 - INFO - Received a prompt request
+2027-01-02 02:12:55,880 - INFO - Prompt validation successful
+2027-01-02 02:12:55,880 - INFO - AI response generated successfully
+2027-01-02 02:12:55,881 - INFO - Received a prompt request
+2027-01-02 02:12:55,881 - ERROR - Prompt processing failed
+Traceback (most recent call last):
+  File "C:\Users\AKSHAT JOHRI\OneDrive\Desktop\AI-Learning-Journey\Python\Day-12\practice.py", line 247, in generate_ai_response
+    validate_prompt(prompt)
+    ~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\AKSHAT JOHRI\OneDrive\Desktop\AI-Learning-Journey\Python\Day-12\practice.py", line 145, in validate_prompt
+    raise InvalidPromptError("Prompt cannot be empty.")
+InvalidPromptError: Prompt cannot be empty.
+2027-01-02 02:12:55,882 - INFO - Received a prompt request
+2027-01-02 02:12:55,882 - INFO - Prompt validation successful
+2027-01-02 02:12:55,882 - INFO - AI response generated successfully
+2027-01-02 02:12:55,882 - INFO - Mini AI application execution completed
