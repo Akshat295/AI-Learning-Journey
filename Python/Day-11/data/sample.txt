@@ -1,0 +1,6 @@
+Python is useful for AI Engineering.
+File handling is an important concept.
+We are learning JSON and CSV.
+Python makes data processing easier.
+Practice makes programming better.
+Learning Python for AI development.
